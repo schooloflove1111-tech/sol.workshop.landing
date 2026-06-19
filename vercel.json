@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "name": "happy-birthday-bo-iu",
+  "builds": [
+    { "src": "index.html", "use": "@vercel/static" }
+  ]
+}
